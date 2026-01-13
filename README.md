@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-  <a href="https://codercart.com">🌐 Website</a> •
+  <!--a href="https://codercart.com">🌐 Website</a--> •
   <a href="https://rahul-thakur.lovable.app/">📁 Portfolio</a> •
   <a href="https://www.linkedin.com/in/rahul-thkr/">💼 LinkedIn</a> •
-  <a href="mailto:info@codercart.com">📧 Hire Me</a>
+  <!--a href="mailto:info@codercart.com">📧 Hire Me</a-->
 </p>
 
 <p align="center">
@@ -59,9 +59,7 @@ I help **startups, founders & businesses** convert ideas into real systems.
 ---
 
 ## 📫 Let’s Work Together
-
-🌐 https://codercart.com  
-📧 info@codercart.com  
+ 
 💼 LinkedIn: rahul-thkr  
 
 ⭐️ Follow for quality backend & full-stack work
