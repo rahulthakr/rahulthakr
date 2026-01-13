@@ -1,6 +1,6 @@
 <!-- Animated Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Rahul+Thakur;Full+Stack+Developer+%7C+Laravel+%7C+MERN;Backend+%26+API+Specialist;Founder+of+Codercart;I+Build+Scalable+Web+Applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Rahul+Thakur;Full+Stack+Developer+%7C+Laravel+%7C+MERN;Backend+%26+API+Specialist;I+Build+Scalable+Web+Applications" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ I help **startups, founders & businesses** convert ideas into real systems.
 
 - 🔭 Web apps, APIs & SaaS platforms  
 - 🌱 Learning DevOps & cloud architecture  
-- 🧑‍💼 Founder of **Codercart**
+ 
 - 📍 India  
 
 ---
