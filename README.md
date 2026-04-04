@@ -32,9 +32,9 @@ I help **startups, founders & businesses** convert ideas into real systems.
 
 ## 🛠 Tech Stack
 
-**Frontend:** React, HTML5, CSS3, JavaScript  
+**Frontend:** React, HTML5, CSS3, JavaScript , NextJs  
 **Backend:** Laravel, PHP, Node.js, Express  
-**Database:** MySQL, MongoDB  
+**Database:** MySQL, MongoDB ,PostgreSQL  
 **Tools:** Git, GitHub, REST APIs  
 
 ---
@@ -53,7 +53,6 @@ I help **startups, founders & businesses** convert ideas into real systems.
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=rahulthakr&show_icons=true&theme=tokyonight)
 ![Streak](https://streak-stats.demolab.com?user=rahulthakr&theme=tokyonight)
 
 ---
