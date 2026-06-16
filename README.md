@@ -49,12 +49,8 @@ I help **startups, founders & businesses** convert ideas into real systems.
 > Client projects are private.  
 > Contact me for demos or case studies.
 
----
-
-## 📊 GitHub Stats
-
-![Streak](https://streak-stats.demolab.com?user=rahulthakr&theme=tokyonight)
-
+ 
+ 
 ---
 
 ## 📫 Let’s Work Together
