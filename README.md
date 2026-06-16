@@ -1,7 +1,6 @@
 <!-- Animated Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&lines=Hi+I'm+Rahul+Thakur+👋;Founder+of+CoderCart;Full+Stack+Developer;Laravel+%7C+MERN+%7C+React+Native;Backend+Architecture+%26+API+Development;Building+Scalable+Digital+Products" />
-  
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi+I'm+Rahul+ThakurFounder+of+CoderCart;Full+Stack+Developer;Laravel+%7C+MERN+%7C+React+Native;Backend+Architecture+%26+API+Development;Building+Scalable+Digital+Products" />
 </p>
 
 <h3 align="center">
